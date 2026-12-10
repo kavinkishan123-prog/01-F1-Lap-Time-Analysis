@@ -11,7 +11,12 @@ This repository is where I document my progress and practise analysing motorspor
 - Data visualisation
 
 ## Projects
-More projects coming soon!
+
+### 01 — F1 Lap Time Analysis
+- Event: 2024 Bahrain Grand Prix
+- Session: Qualifying
+- Tools: Python, Pandas, Matplotlib, FastF1
+- [View Project](01-lap-time-analysis/)
 
 ## Tools
 - Python
