@@ -1,4 +1,5 @@
-# # 🏎️ F1 Data Lab
+# 🏎️ F1 Data Lab
+### Exploring Motorsport Through Data
 
 Hi! I'm learning Python and exploring how data is used in Formula 1.
 
